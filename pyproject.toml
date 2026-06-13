@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logic-deconstruction"
+version = "1.1.0"
+description = "Logic Deconstruction Engine — fallacy detection, argument analysis, and premise mining"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "eluckydog" },
+]
+requires-python = ">=3.9"
+keywords = ["logical-fallacy", "argument-analysis", "critical-thinking", "nlp", "logic"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Education",
+    "Natural Language :: Chinese (Simplified)",
+    "Natural Language :: English",
+]
+
+[project.urls]
+Homepage = "https://github.com/eluckydog/logic-deconstruction"
+Repository = "https://github.com/eluckydog/logic-deconstruction"
+Issues = "https://github.com/eluckydog/logic-deconstruction/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md"]

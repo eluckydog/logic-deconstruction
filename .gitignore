@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WorkBuddy specific (keep reference, ignore generated)
+workbuddy/skills/logic-engine/scripts/__pycache__/
+
+# Test artifacts
+htmlcov/
+.coverage
+.coverage.*
+*.log
+
+# Project specific
+*.cpython-*
+
+# WorkBuddy plugin metadata (keep local, not for GitHub)
+.codebuddy-plugin/
+agents/
+avatars/
